@@ -1,7 +1,11 @@
 # Your Keys Locked Themselves Inside - One-Sentence Excuse
 
+[![make.fun bounty](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+[![rank](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/muniuliuma888/makefun-keys-on-strike/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+[![reward](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/muniuliuma888/makefun-keys-on-strike/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+
 Entry for the make.fun competition
-`u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01`.
+[`u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01`](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01).
 
 `main.py` writes one sentence — the keys' own excuse for locking
 themselves inside — to `/output/entry.txt` (UTF-8, 1-200 characters),
